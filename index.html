@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>GameVille - Premium Gaming</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Mobile Optimizations -->
+    <meta name="theme-color" content="#C6262A">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+</head>
+<body>
+    <!-- Navigation -->
+<nav id="navbar">
+    <div class="nav-container">
+        <div class="nav-logo">GameVille</div>
+        
+        <!-- Mobile Menu Button -->
+        <button class="mobile-menu-btn" id="mobileMenuBtn">
+            <i class="fas fa-bars"></i>
+        </button>
+        
+        <ul class="nav-menu" id="navMenu">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#games-section" class="nav-link">Games</a></li>
+            <li><a href="#news-section" class="nav-link">News</a></li>
+            
+            <!-- SEARCH BAR - Mobile Optimized -->
+            <li class="search-container">
+                <div class="search-wrapper">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="search-input" placeholder="Search all games..." id="searchInput">
+                    <div class="search-suggestions" id="searchSuggestions">
+                        <!-- Search suggestions will appear here -->
+                    </div>
+                </div>
+            </li>
+            
+            <li><a href="#category" class="nav-link">Categories</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+    <!-- Home Section with Parallax -->
+    <section id="home">
+        <video id="bg-video" autoplay muted loop playsinline>
+            <source src="valorant_home_bgv.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="video-overlay"></div>
+        
+        <div class="home-content">
+            <h1 class="site-title">Game Ville</h1>
+            <p class="site-subtitle">
+                "Embark on legendary journeys through breathtaking virtual worlds. 
+                GameVille presents an elite collection of gaming masterpieces where every title 
+                is a gateway to extraordinary adventures, intense competition, and unforgettable stories. 
+                Your next gaming obsession awaits."
+            </p>
+        </div>
+    </section>
+
+    <!-- Game Container Section -->
+    <section id="games-section" class="section">
+        <div class="section-header">
+            <h2>Featured Games</h2>
+            <p>Explore our curated collection of premium games</p>
+        </div>
+        
+        <div class="games-grid">
+            <!-- GTA V Game Card -->
+            <div class="game-container" data-game="gtav">
+                <div class="game-image">
+                    <img src="images/game-covers/gtavcover.jpeg" alt="GTA V">
+                    <div class="game-badge">OPEN WORLD</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">GRAND THEFT AUTO V</h3>
+                    <p class="game-description">The biggest, most dynamic and most diverse open world ever created</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.8</span>
+                        <span class="game-size">85 GB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cyberpunk Game Card -->
+            <div class="game-container" data-game="cyberpunk">
+                <div class="game-image">
+                    <img src="images/game-covers/cyberpunkcover.jpeg" alt="Cyberpunk 2077">
+                    <div class="game-badge">RPG</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">CYBERPUNK 2077</h3>
+                    <p class="game-description">An open-world adventure in the dark future of Night City</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.5</span>
+                        <span class="game-size">60 GB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Black Myth: Wukong Game Card -->
+            <div class="game-container" data-game="blackmythwukong">
+                <div class="game-image">
+                    <img src="images/game-covers/wukongcover.jpg" alt="Black Myth Wukong">
+                    <div class="game-badge">ACTION RPG</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">BLACK MYTH: WUKONG</h3>
+                    <p class="game-description">An Action RPG Rooted in Chinese Mythology</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.9</span>
+                        <span class="game-size">130 GB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Spider-Man Miles Morales Game Card -->
+            <div class="game-container" data-game="spiderman">
+                <div class="game-image">
+                    <img src="images/game-covers/spidermancover.jpg" alt="Spider-Man Miles Morales">
+                    <div class="game-badge">ACTION</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">SPIDER-MAN: MILES MORALES</h3>
+                    <p class="game-description">Become Spider-Man and discover explosive powers</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.7</span>
+                        <span class="game-size">75 GB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Red Dead Redemption 2 Game Card -->
+            <div class="game-container" data-game="rdr2">
+                <div class="game-image">
+                    <img src="images/game-covers/rdr2-cover.jpeg" alt="Red Dead Redemption 2">
+                    <div class="game-badge">OPEN WORLD</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">RED DEAD REDEMPTION 2</h3>
+                    <p class="game-description">America, 1899. The end of the wild west era has begun.</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.9</span>
+                        <span class="game-size">150 GB</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- FC 26 -->
+            <div class="game-container" data-game="fc26">
+                <div class="game-image">
+                    <img src="images/game-covers/fc26cover.jpeg" alt="FIFA">
+                    <div class="game-badge">SPORTS</div>
+                </div>
+                <div class="game-info">
+                    <h3 class="game-title">FC 26</h3>
+                    <p class="game-description">Third installment of the EA Sports FC series of football simulation video games</p>
+                    <div class="game-meta">
+                        <span class="game-rating">★ 4.8</span>
+                        <span class="game-size">57 GB</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news-section" class="section">
+        <div class="news-container">
+            <div class="news-slide">
+                <!-- Slide 1 -->
+                <div class="news-item" style="background-image: url('images/newscover/gta6.jpeg');">
+                    <div class="news-content">
+                        <div class="news-name">GTA VI</div>
+                        <div class="news-description">Rockstar officially announces GTA VI with Vice City setting. Release scheduled for 2025 with groundbreaking graphics and expanded multiplayer.</div>
+                        <a href="gta6-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 2 -->
+                <div class="news-item" style="background-image: url('images/newscover/ananta.jpeg');">
+                    <div class="news-content">
+                        <div class="news-name">Ananta</div>
+                        <div class="news-description">New mythological RPG "Ananta" reveals stunning visuals inspired by Indian mythology. Features epic boss battles and immersive storytelling.</div>
+                        <a href="ananta-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 3 -->
+                <div class="news-item" style="background-image: url('images/newscover/forzahorizon6.jpeg');">
+                    <div class="news-content">
+                        <div class="news-name">Forza Horizon 6</div>
+                        <div class="news-description">Set in Japan, Forza Horizon 6 features the largest open world yet with 700+ cars and dynamic weather system that affects gameplay.</div>
+                        <a href="forza6-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 4 -->
+                <div class="news-item" style="background-image: url('images/newscover/battlefield6.jpeg');">
+                    <div class="news-content">
+                        <div class="news-name">Battlefield 6</div>
+                        <div class="news-description">Next-gen warfare with 128 player battles, destructible environments, and advanced vehicle combat. Releases this holiday season.</div>
+                        <a href="battlefield6-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 5 -->
+                <div class="news-item" style="background-image: url('images/newscover/poppyplaytime.jpeg');">
+                    <div class="news-content">
+                        <div class="news-name">Poppy Playtime 5</div>
+                        <div class="news-description">The horror franchise continues with Chapter 5: "The Final Experiment". New monsters, puzzles, and terrifying gameplay mechanics revealed.</div>
+                        <a href="poppy5-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+                
+                <!-- Slide 6 -->
+                <div class="news-item" style="background-image: url('images/newscover/carxstreet.jpg');">
+                    <div class="news-content">
+                        <div class="news-name">CarX Street</div>
+                        <div class="news-description">Open-world street racing game expands with new Tokyo map, 50+ cars, and deep customization system. Mobile and PC cross-play confirmed.</div>
+                        <a href="carx-news.html" class="read-more-btn">Read More</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-button">
+                <button class="news-prev"><i class="fa-solid fa-arrow-left"></i></button>
+                <button class="news-next"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="category" class="section">
+        <div class="section-header">
+            <h2>Game Categories</h2>
+            <p>Explore games by your favorite genres</p>
+        </div>
+        
+        <div class="categories-grid">
+            <!-- Action Category -->
+            <div class="category-card" data-category="action">
+                <div class="category-icon">
+                    <i class="fas fa-gun"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Action</h3>
+                    <p class="category-description">Fast-paced combat and adrenaline-filled adventures with intense gameplay</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge trending">Trending</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">Spider-Man</span>
+                        <span class="preview-game">Battlefield</span>
+                        <span class="preview-game">Call of Duty</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+
+            <!-- RPG Category -->
+            <div class="category-card" data-category="rpg">
+                <div class="category-icon">
+                    <i class="fas fa-dragon"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">RPG</h3>
+                    <p class="category-description">Immersive stories, character development and epic quests</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge popular">Popular</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">Cyberpunk 2077</span>
+                        <span class="preview-game">Black Myth: Wukong</span>
+                        <span class="preview-game">The Witcher</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+
+            <!-- Sports & Race Category -->
+            <div class="category-card" data-category="sports-race">
+                <div class="category-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Sports & Race</h3>
+                    <p class="category-description">Competitive sports simulations and high-speed racing action</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge new">New</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">FC 26</span>
+                        <span class="preview-game">Forza Horizon</span>
+                        <span class="preview-game">CarX Street</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+
+            <!-- Open World Category -->
+            <div class="category-card" data-category="open-world">
+                <div class="category-icon">
+                    <i class="fas fa-globe-americas"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Open World</h3>
+                    <p class="category-description">Vast explorable worlds with endless possibilities</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge featured">Featured</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">GTA V</span>
+                        <span class="preview-game">Red Dead Redemption 2</span>
+                        <span class="preview-game">Cyberpunk 2077</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+
+            <!-- Strategy & Simulation Category -->
+            <div class="category-card" data-category="strategy-simulation">
+                <div class="category-icon">
+                    <i class="fas fa-chess"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Strategy & Simulation</h3>
+                    <p class="category-description">Tactical thinking and realistic simulation experiences</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge classic">Classic</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">Civilization</span>
+                        <span class="preview-game">SimCity</span>
+                        <span class="preview-game">Age of Empires</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+
+            <!-- Horror & Survival Category -->
+            <div class="category-card" data-category="horror-survival">
+                <div class="category-icon">
+                    <i class="fas fa-ghost"></i>
+                </div>
+                <div class="category-content">
+                    <h3 class="category-title">Horror & Survival</h3>
+                    <p class="category-description">Heart-pounding terror and survival challenges in terrifying environments</p>
+                    <div class="category-stats">
+                        <span class="game-count">20 Games</span>
+                        <span class="category-badge intense">Intense</span>
+                    </div>
+                    <div class="category-preview">
+                        <span class="preview-game">Poppy Playtime</span>
+                        <span class="preview-game">Resident Evil</span>
+                        <span class="preview-game">Silent Hill</span>
+                    </div>
+                </div>
+                <div class="category-hover-effect"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Category Games Modal -->
+    <div id="category-modal" class="category-modal">
+        <div class="category-modal-content">
+            <div class="category-modal-header">
+                <button class="category-back-btn" onclick="closeCategoryModal()">
+                    <i class="fas fa-arrow-left"></i> Back
+                </button>
+                <h2 id="category-modal-title">Action Games</h2>
+                <button class="close-category-modal" onclick="closeCategoryModal()">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="category-modal-body">
+                <div class="category-modal-grid" id="category-modal-grid">
+                    <!-- 20 game cards will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Game Details Page -->
+    <div id="game-details" class="game-details">
+        <div class="details-header">
+            <button class="back-btn" onclick="closeGameDetails()">
+                <i class="fas fa-arrow-left"></i> Back
+            </button>
+            <div class="header-actions">
+                <a href="#" target="_blank" class="download-btn-link">
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i> Download
+                    </button>
+                </a>
+            </div>
+        </div>
+        
+        <div class="game-hero">
+            <div class="hero-media">
+                <!-- YouTube iframe -->
+                <iframe class="hero-video" 
+                        src="" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+                
+                <div class="image-gallery" id="dynamic-gallery">
+                    <!-- Dynamic gallery content will be loaded here -->
+                </div>
+            </div>
+            
+            <div class="hero-content">
+                <div class="game-badge" id="dynamic-badge">EXCLUSIVE</div>
+                <h1 class="game-title-large" id="dynamic-title">Game Title</h1>
+                <h2 class="game-subtitle" id="dynamic-subtitle">Game Subtitle</h2>
+                
+                <div class="game-stats">
+                    <div class="stat">
+                        <span class="stat-value" id="dynamic-rating">0.0★</span>
+                        <span class="stat-label">Rating</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="dynamic-size">0GB</span>
+                        <span class="stat-label">Size</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value" id="dynamic-age">0+</span>
+                        <span class="stat-label">Age</span>
+                    </div>
+                </div>
+                
+                <p class="game-description-large" id="dynamic-description">
+                    Game description will be loaded here.
+                </p>
+                
+                <div class="game-features" id="dynamic-features">
+                    <!-- Dynamic features will be loaded here -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="image-modal">
+        <span class="close-modal" onclick="closeModal()">&times;</span>
+        <img class="modal-content" id="modalImage">
+    </div>
+
+<!-- About Section -->
+<section class="about-section" id="contact">
+    <div class="about-main-container">
+        <div class="video-container">
+            <video id="aboutVideo" autoplay muted playsinline loop preload="metadata">
+                <source src="gamingsetup.mp4" type="video/mp4">
+                <source src="gamingsetup.webm" type="video/webm">
+                Your browser does not support the video tag.
+            </video>
+        </div>
+        
+        <div class="content-container">
+            <div class="content-wrapper">
+                <div class="description-section">
+                    <h2>Our Story</h2>
+                    <p>I am the Founder, and like you, I am an enthusiast who believes every high-performance vehicle has a unique story—from engineering marvels to track pedigree. My vision for Cars Ville was born from a singular passion for automotive excellence.</p>
+                </div>
+                
+                <div class="subscribe-section">
+                    <h3>Stay connected with US!</h3>
+                    <form class="email-form" id="subscribeForm">
+                        <div class="email-input-group">
+                            <input type="email" name="email" placeholder="Enter your email" class="email-input" required>
+                            <button type="submit" class="subscribe-btn">
+                                <i class="fas fa-paper-plane"></i>
+                                Subscribe
+                            </button>
+                        </div>
+                        <div class="validation-dropdown" id="validationDropdown">
+                            <div class="validation-item invalid">
+                                <i class="fas fa-times"></i>
+                                Must contain @ symbol
+                            </div>
+                            <div class="validation-item invalid">
+                                <i class="fas fa-times"></i>
+                                Must contain domain (.com/.lk/etc.)
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                
+                <div class="social-section">
+                    <div class="social-icons">
+                        <a href="#" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Category Games Modal -->
+    <div id="category-modal" class="category-modal">
+        <!-- ... existing modal code ... -->
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
